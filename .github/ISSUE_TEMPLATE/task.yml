@@ -1,0 +1,20 @@
+name: Task
+description: Work that isn't a bug or a feature (upgrade, cleanup, test cycle, config)
+# type: Task   # works only in an org repo (Openprise); left out in this personal test repo
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to be done?
+    validations: { required: true }
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The check that shows it's finished.
+    validations: { required: true }
+  - type: input
+    id: related
+    attributes:
+      label: Related issue or release
+      placeholder: "#1234 or 2027 R1"
