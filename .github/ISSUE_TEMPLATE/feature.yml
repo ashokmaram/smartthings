@@ -2,6 +2,12 @@ name: Feature request
 description: New capability or a change to how something works
 # type: Feature   # works only in an org repo (Openprise); left out in this personal test repo
 body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Is this new, or a change to something that exists?
+      options: [New capability, Improvement to existing]
+    validations: { required: true }
   - type: textarea
     id: problem
     attributes:
