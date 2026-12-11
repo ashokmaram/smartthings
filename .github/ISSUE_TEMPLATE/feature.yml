@@ -1,0 +1,30 @@
+name: Feature request
+description: New capability or a change to how something works
+# type: Feature   # works only in an org repo (Openprise); left out in this personal test repo
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve, and for whom?
+    validations: { required: true }
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should happen when it's done?
+    validations: { required: true }
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How QA will know it works. One line per check.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+  - type: input
+    id: requested-by
+    attributes:
+      label: Requested by (customer, CSM, PM)
+  - type: input
+    id: pm
+    attributes:
+      label: PM who signs off on the behavior
